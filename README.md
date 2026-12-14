@@ -53,19 +53,6 @@
 | `keywords` | 검색에 활용할 핵심 키워드 |
 
 
-\```json
-{
-  "id": "cat-001",
-  "animal": "cat",
-  "title": "반려묘 관련 질문 제목",
-  "content": "질문과 관련된 상세 정보 및 안내 내용",
-  "category": "health",
-  "source": "RSPCA",
-  "source_type": "web",
-  "url": "원문 자료 URL",
-  "keywords": ["고양이", "건강", "반려묘"]
-}
-\```
 
 ---
 
